@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: timeline-to-gpx
+Version: 0.1.0
+Summary: Convert Google Timeline JSON to GPX
+Requires-Python: >=3.10
